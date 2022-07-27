@@ -1,5 +1,16 @@
 ### [Parts](https://github.com/janfic/parts/wiki/Parts)
 * [Game Design and Features]()
+  * Crafting
+  * Inventory
+  * Basic Survival
+    * Energy / Hunger
+    * Body System
+    * Temperature
+    * Comfort System
+    * Thirst System
+  * Weather
+  * World Generation
+  * Combat
 * [Technical]()
 * [Art and Aesthetic]()
 
