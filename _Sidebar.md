@@ -1,5 +1,5 @@
 [Parts]()
-* [Survival Game Design + Features]()
+* [Game Design and Features]()
 * [Technical]()
 * [Art and Aesthetic]()
 
