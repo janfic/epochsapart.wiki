@@ -1,4 +1,4 @@
-### [Parts]()
+### [Parts](https://github.com/janfic/parts/wiki)
 * [Game Design and Features]()
 * [Technical]()
 * [Art and Aesthetic]()
