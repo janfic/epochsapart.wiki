@@ -3,15 +3,15 @@
 * [Technical]()
 * [Art and Aesthetic]()
 
-### [Survival Game Notes]()
+### [Survival Game Notes](https://github.com/janfic/parts/wiki/Survival-Game-Notes)
 * Feature Based Game Notes
-  * [Crafting System Design]()
+  * [Crafting System Design](https://github.com/janfic/parts/wiki/Crafting-System-Design)
   * [Basic Survival Mechanics Design]()
   * [Inventory System Design]()
   * [Transportation System Design]()
   * [Procedural Generation Design]()
 * Game-play Research Notes
-  * [No Man's Sky Game Notes]()
+  * [No Man's Sky Game Notes](https://github.com/janfic/parts/wiki/No-Man's-Sky-Gameplay-Design-Research-Notes)
   * [ARK: Survival Evolved]()
 * Video Notes
 
