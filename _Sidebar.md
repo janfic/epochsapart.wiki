@@ -1,9 +1,9 @@
-[Parts]()
+### [Parts]()
 * [Game Design and Features]()
 * [Technical]()
 * [Art and Aesthetic]()
 
-[Survival Game Notes]()
+### [Survival Game Notes]()
 * Feature Based Game Notes
   * [Crafting System Design]()
   * [Basic Survival Mechanics Design]()
@@ -15,4 +15,4 @@
   * [ARK: Survival Evolved]()
 * Video Notes
 
-Unsorted Notes / Ideas
+### Unsorted Notes / Ideas
