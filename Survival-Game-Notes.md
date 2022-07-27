@@ -1,1 +1,1 @@
-Notes about survival games I've experienced. Features I do and don't like, game design desisions to think about
+Notes about survival games I've experienced. Features I do and don't like, game design decisions to think about. This is mainly observations about game design, usually criticisms. Ideas and original(hopefully) game features and design based on these criticisms will probably have their own page or included in the criticism.
