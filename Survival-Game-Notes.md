@@ -1,0 +1,1 @@
+Notes about survival games I've experienced. Features I do and don't like, game design desisions to think about
