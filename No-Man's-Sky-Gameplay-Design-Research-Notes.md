@@ -6,3 +6,4 @@ Design topics noted down observation:
 * **[Inventory System Design]()**
 * **[Procedural Generation Design]()**
 * **[Infinite World Design]()**
+* **[Lore System]()**
