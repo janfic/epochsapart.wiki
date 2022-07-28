@@ -21,6 +21,7 @@
   * [Inventory System Design]()
   * [Transportation System Design]()
   * [Procedural Generation Design]()
+  * [Lore System / Exploration]()
 * Game-play Research Notes
   * [No Man's Sky Game Notes](https://github.com/janfic/parts/wiki/No-Man's-Sky-Gameplay-Design-Research-Notes)
   * [ARK: Survival Evolved]()
