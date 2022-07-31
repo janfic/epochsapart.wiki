@@ -1,6 +1,11 @@
 Welcome to the Parts information hub! Here you can find everything about everything about Parts. I treat this as the Parts game design document and put all inportant game design information here. 
 
 # Table of Contents
+## Overview
+### Summary
+### Goals
+### Timelines
+
 ## Game Features and Mechanics
 ### World Generation
 ### Body and Action System
