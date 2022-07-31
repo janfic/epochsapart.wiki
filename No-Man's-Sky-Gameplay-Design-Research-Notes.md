@@ -1,6 +1,7 @@
 I bought No Man's Sky, on sale, recently and have tried it out and have a decent amount of hours in it now. Here are some things about No Man's Sky I have observed as I play it. 
 
 Design topics noted down observation:
+* **[Basic Survival Design]()**
 * **[Crafting System Design]()**
   * No Man's Sky's crafting system involves managing a large array of items, with a large array of possibilities, that only grows with the game and the sci-fi genre. There are clearly great things and not so great things about this system, especially involving the UI and machinery.
     * _Pros / Positive Features_
