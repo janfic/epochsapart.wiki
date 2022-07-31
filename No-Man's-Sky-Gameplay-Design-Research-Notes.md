@@ -16,6 +16,9 @@ Design topics noted down observation:
   * _Cons / Negative Mechanics_
     * **Nonsensical**. Sometimes the transportation can be lacking some thought in what you can and cant do when and where. For example, some times I can summon the player hub, but not others. I can't "hyperdrive" away when on a planet or in combat, but I can after a little bit to "escape" enemies. I think giving players the ability to escape using fast traveling or speedy methods is fair if the fuel system is balanced enough for punishing them for it. 
 * **[Inventory System Design]()**
+  * _Pros / Positive Mechanics_
+  * _Neutral / Debateable Mechanics_
+  * _Cons / Negative Mechanics_
 * **[Procedural Generation Design]()**
 * **[Infinite World Design]()**
 * **[Lore System]()**
