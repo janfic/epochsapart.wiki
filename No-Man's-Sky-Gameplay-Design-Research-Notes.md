@@ -29,4 +29,5 @@ Design topics noted down observation:
     * **Inventory Categories**. This is a great idea, to have different portions of your inventory to put different types of things. Unfortunately it isn't enforced much. Only the "tech" portion is really enforced and even than you can put tech in the "general" grid. It seems like it is simplifying an over-complication.
 * **[Procedural Generation Design]()**
 * **[Infinite World Design]()**
-* **[Lore System]()**
+* **[Lore System Design]()**
+* **[Combat System Design]()**
