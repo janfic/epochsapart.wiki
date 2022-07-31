@@ -1,1 +1,1 @@
-the parts landing page
+Welcome to the Parts information hub! 
