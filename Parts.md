@@ -4,4 +4,8 @@ Welcome to the Parts information hub! Here you can find everything about everyth
 
 ## Lore and Story
 
+## Art, Aesthetic and World Feel
+
 ## Marketing
+
+## 
