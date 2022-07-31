@@ -26,7 +26,6 @@ Unfortunately, many crafting and survival games have a large amount of items to 
 
 ### Neutral Design Choices
 
-
 ### Positive Design Choices
 *Abstracting Crafting Recipe Ingredients* 
 
