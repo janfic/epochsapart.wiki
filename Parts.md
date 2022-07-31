@@ -25,3 +25,9 @@ Welcome to the Parts information hub! Here you can find everything about everyth
 ### Target Audience
 ### Social Media Platforms
 ### Campaigns
+
+## Technical
+### System Architecture
+### DevOps
+### Tools
+### Distribution
