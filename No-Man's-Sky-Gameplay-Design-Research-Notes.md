@@ -21,6 +21,7 @@ Design topics noted down observation:
     * **Simple**. Given the vast tech tree and large amount of items the inventory simplifies such vast amounts of items by dumming down the inventory. This allows the player to really understand what they have and how much. 
     * **Predictable Unlocking**. Because there are only two ways to unlock more slots, the player can prepare resources or currency in large quantities to unlock a lot at a time.
   * _Neutral / Debatable Mechanics_
+    * **UI Labels**. I don't thing there are enough labels for the inventory. It is very hard to find an item if I don't know what it looks like. However, because NMS has so many items I understand the decision to not have labels.
   * _Cons / Negative Mechanics_
     * **UI Issues**. Unfortunately it is really difficult to see how much of a material you have if they are scattered throughout multiple inventories ( Like your starship, carrier, exosuit, or exocraft or vault ). It adds another level of management to the user. This, in my opinion, would be beneficial and preferred in the design if the game was more centered around that, but the game seems to be about building and exploration. Automation is very limited in the game and having an inventory that doesn't auto-sort or manage itself can thwart off some players, especially end-game with many items.
     * **Slot Unlocking**. In the game design and the "tech based" gameplay. This mechanic makes sense, but unfortunately the mechanics to unlock more slots is very boring and repetitive in my opinion. 
