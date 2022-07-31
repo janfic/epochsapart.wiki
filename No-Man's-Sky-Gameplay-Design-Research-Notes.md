@@ -2,7 +2,7 @@ I bought No Man's Sky, on sale, recently and have tried it out and have a decent
 
 Design topics noted down observation:
 * **[Basic Survival Design]()**
-* **[Crafting System Design]()**
+* **[Crafting System Design](https://github.com/janfic/parts/wiki/Crafting-System-Design)**
   * No Man's Sky's crafting system involves managing a large array of items, with a large array of possibilities, that only grows with the game and the sci-fi genre. There are clearly great things and not so great things about this system, especially involving the UI and machinery.
     * _Pros / Positive Features_
       * The Crafting Design of items and resources in the game are unique in look and name, but give key basic "element" resources to craft with. This allows **simplicity** in a large never-ending world giving the crafting and tech tree a bit of sanity.
