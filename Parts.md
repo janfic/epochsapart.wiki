@@ -3,9 +3,12 @@ Welcome to the Parts information hub! Here you can find everything about everyth
 # Table of Contents
 ## Game Features and Mechanics
 ### World Generation
+### Body and Action System
 ### Player Movement and Controls
 ### Inventory Systems
 ### Crafting System
+### Basic Survival
+### Combat System
 
 ## Lore and Story
 ### Themes
