@@ -37,6 +37,5 @@ Design topics noted down observation:
       * **Slot Unlocking**. In the game design and the "tech based" gameplay. This mechanic makes sense, but unfortunately the mechanics to unlock more slots is very boring and repetitive in my opinion. 
       * **Inventory Categories**. This is a great idea, to have different portions of your inventory to put different types of things. Unfortunately it isn't enforced much. Only the "tech" portion is really enforced and even than you can put tech in the "general" grid. It seems like it is simplifying an over-complication.
 * **[Procedural Generation Design]()**
-* **[Infinite World Design]()**
 * **[Lore System Design]()**
 * **[Combat System Design]()**
