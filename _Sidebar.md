@@ -24,7 +24,7 @@
   * [Lore System / Exploration]()
 * Game-play Research Notes
   * [No Man's Sky Game Notes](https://github.com/janfic/parts/wiki/No-Man's-Sky-Gameplay-Design-Research-Notes)
-  * [ARK: Survival Evolved]()
+  * [ARK: Survival Evolved](https://github.com/janfic/parts/wiki/ARK:-Survival-Evolved-Gameplay-Design-Research-Notes)
 * Video Notes
 
 ### Unsorted Notes / Ideas
