@@ -1,6 +1,6 @@
 ### [Parts](https://github.com/janfic/parts/wiki/Parts)
 * [Game Design and Features](https://github.com/janfic/parts/wiki/Parts#game-features-and-mechanics)
-  * Crafting
+  * [Crafting](https://github.com/janfic/parts/wiki/Parts-Crafting-Design)
   * Inventory
   * Basic Survival
     * Energy / Hunger
