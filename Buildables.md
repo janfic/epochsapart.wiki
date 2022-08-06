@@ -34,6 +34,10 @@ Buildables are blueprints that must be placed in the real world on a tile(s) in 
 * Mill
 * Fridge*
 * Smoke box*
+* Horse Wagon
+* Fence Gate
+* Stairs
+* Carpet
 
 
 
