@@ -20,6 +20,9 @@ a * indicates that this item has possible variants ( such as an OAK twig or BIRC
 * Ore*
 * Mushroom*
 * Animal Skin*
+* Clay
+* Seaweed
+* Bone*
 
 ### Components
 * Plant
