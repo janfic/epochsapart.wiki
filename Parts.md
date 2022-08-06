@@ -15,6 +15,13 @@ Welcome to the Parts information hub! Here you can find everything about everyth
 ### Basic Survival
 ### Combat System
 
+## Content
+### Materials
+### Blueprints
+### Tools and Weapons
+### World Tiles and Biomes
+### Entities
+
 ## Lore and Story
 ### Themes
 ### Main Story
