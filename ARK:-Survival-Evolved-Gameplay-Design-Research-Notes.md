@@ -15,12 +15,12 @@ ARK: Survival Evolved has the term "survival" in the title and based on the titl
       
 * **[Crafting System Design](https://github.com/janfic/parts/wiki/Crafting-System-Design)**
   * The crafting system in ARK is pretty standard. There are blueprints with a resource requirement and if the player has those resources and the blueprint then the player can lose those resources to gain that item. Some craftable items require to be created in a specialized inventory, like a workbench or station.
-  * _Pros / Positive Features_
-    * **Easy to Learn**. In ARK the crafting system is really easy to learn due to its simplicity.
-    * **Quality**. ARK has different quality items that are more expensive resource wise but benifit the player in survival.
-  * _Cons / Negative Features_
-    * **Grind**. To get a high quality blueprint one must grind for hours to get that blueprint, then hours to get the materials. 
-    * **Unlockable Blueprints**. This is self-explainatory. See NMS or the general crafting design page.
+    * _Pros / Positive Features_
+      * **Easy to Learn**. In ARK the crafting system is really easy to learn due to its simplicity.
+      * **Quality**. ARK has different quality items that are more expensive resource wise but benifit the player in survival.
+    * _Cons / Negative Features_
+      * **Grind**. To get a high quality blueprint one must grind for hours to get that blueprint, then hours to get the materials. 
+      * **Unlockable Blueprints**. This is self-explainatory. See NMS or the general crafting design page.
 * **[Transportation System Design]()**
 * **[Inventory System Design]()**
 * **[Lore System Design]()**
