@@ -35,3 +35,4 @@ a * indicates that this item has possible variants ( such as an OAK twig or BIRC
 * Bucket
 * Build Planner
 * Building Matt
+* Skinning Knife
