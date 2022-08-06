@@ -4,6 +4,7 @@ Buildables are blueprints that must be placed in the real world on a tile(s) in 
 ### Buildables
 
 * Fire pit
+* Tent
 * Sleeping Bag
 * Bed
 * Chair
