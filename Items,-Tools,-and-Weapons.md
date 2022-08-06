@@ -39,3 +39,19 @@ a * indicates that this item has possible variants ( such as an OAK twig or BIRC
 * Clay Pan
 * Clay Plate
 * Clay Pot
+* Shovel
+* Rake
+* Bag*
+* Shirt*
+* Belt*
+* Hat*
+* Gloves*
+* Shoes*
+* Pants*
+* Clay Tool ( Shaper, Carver )
+* Clay Mold
+* Candle
+* Torch
+* Cutting Board
+* Scissors
+* Science Matt
