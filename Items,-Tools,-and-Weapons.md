@@ -36,3 +36,6 @@ a * indicates that this item has possible variants ( such as an OAK twig or BIRC
 * Build Planner
 * Building Matt
 * Skinning Knife
+* Clay Pan
+* Clay Plate
+* Clay Pot
